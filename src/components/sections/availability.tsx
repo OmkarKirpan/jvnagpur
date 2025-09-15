@@ -16,7 +16,7 @@ export default function AvailabilitySection() {
     new Date(2024, 7, 12), 
     new Date(2024, 7, 25),
     new Date(2024, 8, 5),
-    new Date(2024, 8, 15),
+    new Date(2025, 10, 10),
   ];
 
   React.useEffect(() => {
