@@ -6,6 +6,7 @@ import GallerySection from '@/components/sections/gallery';
 import PricingSection from '@/components/sections/pricing';
 import AvailabilitySection from '@/components/sections/availability';
 import FaqSection from '@/components/sections/faq';
+import LocationSection from '@/components/sections/location';
 import WhatsAppWidget from '@/components/whatsapp-widget';
 
 export default function Home() {
@@ -19,6 +20,7 @@ export default function Home() {
         <PricingSection />
         <AvailabilitySection />
         <FaqSection />
+        <LocationSection />
       </main>
       <Footer />
       <WhatsAppWidget phoneNumber="+918048766684" message="Hello! I'm interested in booking your venue." />
