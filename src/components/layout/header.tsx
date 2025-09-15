@@ -1,11 +1,12 @@
 
+
 'use client';
 
 import * as React from 'react';
 import Link from 'next/link';
 import { Menu, Sprout } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
+import { Sheet, SheetContent, SheetDescription, SheetHeader, SheetTitle, SheetTrigger } from '@/components/ui/sheet';
 
 const navLinks = [
   { href: '#gallery', label: 'Gallery' },
@@ -67,11 +68,18 @@ export default function Header() {
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
+              <SheetHeader>
+                <SheetTitle>
+                   <Link href="/" className="flex items-center gap-2">
+                     <Sprout className="h-6 w-6 text-primary" />
+                     <span className="font-headline text-lg font-bold">JVG Nagpur</span>
+                  </Link>
+                </SheetTitle>
+                <SheetDescription>
+                  Navigate through our website sections.
+                </SheetDescription>
+              </SheetHeader>
               <div className="grid gap-6 p-6">
-                <Link href="/" className="flex items-center gap-2">
-                   <Sprout className="h-6 w-6 text-primary" />
-                   <span className="font-headline text-lg font-bold">JVG Nagpur</span>
-                </Link>
                 <nav className="grid gap-4">
                   {navLinks.map((link) => (
                     <Link
