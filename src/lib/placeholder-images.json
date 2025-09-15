@@ -1,3 +1,52 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Elegant wedding setup in a grand hall with warm lighting.",
+      "imageUrl": "https://picsum.photos/seed/jvg-hero/1920/1080",
+      "imageHint": "wedding hall"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Spacious main hall decorated for a wedding reception.",
+      "imageUrl": "https://picsum.photos/seed/jvg-gallery1/800/600",
+      "imageHint": "reception hall"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Beautifully set dining tables with floral centerpieces.",
+      "imageUrl": "https://picsum.photos/seed/jvg-gallery2/800/600",
+      "imageHint": "wedding dining"
+    },
+    {
+      "id": "gallery-3",
+      "description": "The grand entrance of Jawahar Vidyarthi Gruha, adorned with lights.",
+      "imageUrl": "https://picsum.photos/seed/jvg-gallery3/800/600",
+      "imageHint": "venue entrance"
+    },
+    {
+      "id": "gallery-4",
+      "description": "A close-up of the stage decoration for a ceremony.",
+      "imageUrl": "https://picsum.photos/seed/jvg-gallery4/800/600",
+      "imageHint": "wedding stage"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Guests enjoying a vegetarian feast in the dining area.",
+      "imageUrl": "https://picsum.photos/seed/jvg-gallery5/800/600",
+      "imageHint": "catering food"
+    },
+    {
+      "id": "gallery-6",
+      "description": "An aerial view of the venue layout during an event.",
+      "imageUrl": "https://picsum.photos/seed/jvg-gallery6/800/600",
+      "imageHint": "event space"
+    },
+    {
+      "id": "about-image",
+      "description": "A historical photo of the venue's inauguration.",
+      "imageUrl": "https://picsum.photos/seed/jvg-about/600/400",
+      "imageHint": "historic building"
+    }
+  ]
 }
