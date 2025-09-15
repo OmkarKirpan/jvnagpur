@@ -1,7 +1,7 @@
 import { MapPin } from 'lucide-react';
 
 export default function LocationSection() {
-  const googleMapsUrl = `https://maps.google.com/maps?q=21.14837596060121,79.06244061247095&hl=en&z=16&output=embed`;
+  const googleMapsUrl = `https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1540.8261986876892!2d79.05964178040689!3d21.14797200417334!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bd4c05f375942d9%3A0xaa15ad993edafe90!2sJawahar%20Vidyarthi%20Gruha!5e0!3m2!1sen!2sin!4v1757942400975!5m2!1sen!2sin`;
 
   return (
     <section id="location" className="py-16 md:py-24 bg-white">
