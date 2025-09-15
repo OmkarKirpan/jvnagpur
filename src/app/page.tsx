@@ -21,7 +21,7 @@ export default function Home() {
         <FaqSection />
       </main>
       <Footer />
-      <WhatsAppWidget phoneNumber="+911234567890" message="Hello! I'm interested in booking your venue." />
+      <WhatsAppWidget phoneNumber="+918048766684" message="Hello! I'm interested in booking your venue." />
     </div>
   );
 }
