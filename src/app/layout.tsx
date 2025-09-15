@@ -5,6 +5,7 @@ import './globals.css';
 export const metadata: Metadata = {
   title: 'Jawahar Vidyarthi Gruha, Civil Lines, Nagpur',
   description: 'A premier venue for weddings and events in Civil Lines, Nagpur, with a rich community heritage.',
+  keywords: ['Banquet Halls', 'Wedding Lawns', 'Birthday Party Halls', 'Party Halls', 'Party Plots', 'Marriage Halls', 'Wedding Venue Nagpur', 'Event Space Nagpur'],
 };
 
 export default function RootLayout({
