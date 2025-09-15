@@ -8,23 +8,43 @@ import {
 const faqItems = [
   {
     question: "What is your policy on alcohol?",
-    answer: "To maintain a family-friendly and traditional atmosphere, we have a strict no-alcohol policy on our premises. We do not permit the consumption or serving of alcoholic beverages.",
+    answer: "To maintain a family-friendly and traditional atmosphere, we have a strict no-alcohol policy. Alcohol is not permitted on the premises, and we do not allow outside alcohol. There are no corkage charges as it is not applicable.",
   },
   {
     question: "Is non-vegetarian food allowed?",
-    answer: "Our venue is strictly vegetarian. All catering, whether provided by our partners or external vendors, must adhere to a vegetarian-only menu. This is a core part of our community's values.",
+    answer: "Our venue is strictly vegetarian. Outside catering is allowed, but it must be vegetarian only. Non-vegetarian food is strictly prohibited.",
   },
   {
     question: "What are the venue's operational timings?",
-    answer: "The venue is typically available for events from 9:00 AM to 11:00 PM. Specific timings can be adjusted based on the package and event type. Please discuss your requirements with our event coordinator.",
+    answer: "The venue operates from 7:00 AM to 6:00 PM. The venue closes at 6:00 PM. However, overnight weddings are permitted. Please discuss your specific requirements with our event coordinator.",
   },
   {
-    question: "Do you provide in-house catering?",
-    answer: "Yes, we have a panel of esteemed vegetarian caterers who offer a wide range of delicious cuisines starting from ₹700 per plate. You can choose from our list or, under certain conditions, bring your own licensed vegetarian caterer.",
+    question: "Do you provide in-house catering or food?",
+    answer: "The venue does not provide food or catering services. You are welcome to bring in your own outside caterer, provided they serve strictly vegetarian food.",
   },
   {
     question: "What is the venue's capacity?",
-    answer: "Our main hall can comfortably accommodate up to 500 guests in a theatre-style seating and up to 300 guests for a banquet-style setup. The dining area has a capacity for 200 guests at a time.",
+    answer: "Our main hall can comfortably accommodate a large number of guests. We have fully air-conditioned halls and ample parking space for up to 50 vehicles.",
+  },
+  {
+    question: "What is the booking and cancellation policy?",
+    answer: "The total booking amount is ₹66,500. Please note that bookings are non-cancellable. Taxes on food and beverages are applicable at 18%.",
+  },
+  {
+    question: "Are there any restrictions on decorations?",
+    answer: "We have in-house décor services available and outside decorators are not permitted. This ensures a consistent standard of quality and aesthetics for all events held at our venue.",
+  },
+  {
+    question: "Are traditional ceremonies like Baarat, Hawan, and firecrackers allowed?",
+    answer: "Yes, Baarat, Hawan ceremonies, and firecrackers are all permitted. We aim to accommodate traditional wedding rituals.",
+  },
+  {
+    question: "Is there lodging available at the venue?",
+    answer: "No, rooms are not available for lodging. However, we do provide 4 complimentary air-conditioned changing rooms for the convenience of your party.",
+  },
+  {
+    question: "What is the policy on music?",
+    answer: "Music is a wonderful part of any celebration. However, late-night music is not allowed to ensure we respect the peace of the surrounding area.",
   },
 ];
 

@@ -49,8 +49,7 @@ export default function PricingSection() {
         <div className="mx-auto max-w-3xl text-center mb-12">
           <h2 className="font-headline text-3xl font-bold tracking-tight sm:text-4xl">Packages & Pricing</h2>
           <p className="mt-4 text-muted-foreground">
-            Choose the perfect package for your special day. Our vegetarian catering starts from{' '}
-            <span className="font-bold text-primary">₹700 per plate</span>.
+            Choose the perfect package for your special day. Outside vegetarian catering is welcome.
           </p>
         </div>
 
