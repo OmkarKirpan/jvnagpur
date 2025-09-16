@@ -13,7 +13,7 @@ export default function HeroSection() {
     <section className="relative h-[80vh] min-h-[500px] w-full">
       {heroImage && (
         <Image
-          path={heroImage.path}
+          src={heroImage.path}
           alt={heroImage.description}
           className="object-cover w-full h-full"
           lqip={{ active: true }}

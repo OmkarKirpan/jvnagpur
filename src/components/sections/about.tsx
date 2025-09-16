@@ -30,7 +30,7 @@ export default function AboutSection() {
           <div className="relative">
             {aboutImage && (
               <Image
-                path={aboutImage.path}
+                src={aboutImage.path}
                 alt={aboutImage.description}
                 width={600}
                 height={400}

@@ -25,7 +25,7 @@ export default function GallerySection() {
             <Card key={image.id} className="overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-xl">
               <CardContent className="p-0">
                 <Image
-                  path={image.path}
+                  src={image.path}
                   alt={image.description}
                   width={800}
                   height={600}
