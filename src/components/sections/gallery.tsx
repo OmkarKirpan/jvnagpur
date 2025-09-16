@@ -1,8 +1,11 @@
-import Image from 'next/image';
+
+'use client';
+
+import { Image } from '@imagekit/react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Camera, Video } from 'lucide-react';
+import { Video } from 'lucide-react';
 
 export default function GallerySection() {
   const galleryImages = PlaceHolderImages.filter(p => p.id.startsWith('gallery-'));
@@ -22,12 +25,12 @@ export default function GallerySection() {
             <Card key={image.id} className="overflow-hidden transition-transform duration-300 hover:scale-105 hover:shadow-xl">
               <CardContent className="p-0">
                 <Image
-                  src={image.imageUrl}
+                  path={image.path}
                   alt={image.description}
                   width={800}
                   height={600}
                   className="w-full h-auto object-cover aspect-[4/3]"
-                  data-ai-hint={image.imageHint}
+                  lqip={{ active: true }}
                 />
               </CardContent>
               <CardHeader>

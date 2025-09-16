@@ -1,4 +1,7 @@
-import Image from 'next/image';
+
+'use client';
+
+import { Image } from '@imagekit/react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
@@ -10,12 +13,10 @@ export default function HeroSection() {
     <section className="relative h-[80vh] min-h-[500px] w-full">
       {heroImage && (
         <Image
-          src={heroImage.imageUrl}
+          path={heroImage.path}
           alt={heroImage.description}
-          fill
-          className="object-cover"
-          priority
-          data-ai-hint={heroImage.imageHint}
+          className="object-cover w-full h-full"
+          lqip={{ active: true }}
         />
       )}
       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/30 to-transparent" />

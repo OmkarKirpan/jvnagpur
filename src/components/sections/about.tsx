@@ -1,4 +1,7 @@
-import Image from 'next/image';
+
+'use client';
+
+import { Image } from '@imagekit/react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { IndianMotifIcon } from '@/components/icons/indian-motif-icon';
 
@@ -27,12 +30,12 @@ export default function AboutSection() {
           <div className="relative">
             {aboutImage && (
               <Image
-                src={aboutImage.imageUrl}
+                path={aboutImage.path}
                 alt={aboutImage.description}
                 width={600}
                 height={400}
                 className="rounded-lg shadow-lg"
-                data-ai-hint={aboutImage.imageHint}
+                lqip={{ active: true }}
               />
             )}
             <div className="absolute -bottom-4 -right-4 w-full h-full border-4 border-accent rounded-lg -z-10"></div>
